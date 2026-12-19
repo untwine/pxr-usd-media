@@ -9,7 +9,7 @@
 over "GLOBAL" (
     customData = {
         string libraryName      = "usdMedia"
-        string libraryPath      = "pxr/usd/usdMedia"
+        string libraryPath      = "pxr/usdMedia"
     }
 )
 {
@@ -176,7 +176,7 @@ class "AssetPreviewsAPI" (
     customData = {
         token apiSchemaType = "singleApply"
         string extraIncludes = """
-#include "pxr/usd/sdf/types.h"
+#include <pxr/sdf/types.h>
     """
         dictionary schemaTokens = {
             dictionary previews = {

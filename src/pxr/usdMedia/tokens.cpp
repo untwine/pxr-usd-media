@@ -4,9 +4,9 @@
 // Licensed under the terms set forth in the LICENSE.txt file available at
 // https://openusd.org/license.
 //
-#include "pxr/usd/usdMedia/tokens.h"
+#include <pxr/usdMedia/tokens.h>
 
-PXR_NAMESPACE_OPEN_SCOPE
+USDMEDIA_NAMESPACE_OPEN_SCOPE
 
 UsdMediaTokensType::UsdMediaTokensType() :
     auralMode("auralMode", TfToken::Immortal),
@@ -84,4 +84,4 @@ UsdMediaTokensType::UsdMediaTokensType() :
 
 TfStaticData<UsdMediaTokensType> UsdMediaTokens;
 
-PXR_NAMESPACE_CLOSE_SCOPE
+USDMEDIA_NAMESPACE_CLOSE_SCOPE

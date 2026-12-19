@@ -5,10 +5,10 @@
 // https://openusd.org/license.
 //
 // GENERATED FILE.  DO NOT EDIT.
-#include "pxr/external/boost/python/class.hpp"
-#include "pxr/usd/usdMedia/tokens.h"
+#include <pxr/boost/python/class.hpp>
+#include <pxr/usdMedia/tokens.h>
 
-PXR_NAMESPACE_USING_DIRECTIVE
+USDMEDIA_NAMESPACE_USING_DIRECTIVE
 
 #define _ADD_TOKEN(cls, name) \
     cls.add_static_property(#name, +[]() { return UsdMediaTokens->name.GetString(); });

@@ -1,0 +1,55 @@
+// Copyright 2016 Pixar
+//
+// Licensed under the terms set forth in the LICENSE.txt file available at
+// https://openusd.org/license.
+//
+
+#ifndef PXR_USDMEDIA_H
+#define PXR_USDMEDIA_H
+
+#include <pxr/tf/pxr.h>
+#include <pxr/vt/pxr.h>
+#include <pxr/sdf/pxr.h>
+#include <pxr/usd/pxr.h>
+#include <pxr/usdGeom/pxr.h>
+
+#ifdef PXR_PYTHON_SUPPORT_ENABLED
+#include <pxr/boost/python/common.hpp>
+#endif
+
+#define USDMEDIA_MAJOR_VERSION @PROJECT_VERSION_MAJOR@
+#define USDMEDIA_MINOR_VERSION @PROJECT_VERSION_MINOR@
+#define USDMEDIA_PATCH_VERSION @PROJECT_VERSION_PATCH@
+
+#define USDMEDIA_VERSION (USDMEDIA_MAJOR_VERSION * 10000 \
+                        + USDMEDIA_MINOR_VERSION * 100   \
+                        + USDMEDIA_PATCH_VERSION)
+
+#define PXR_NS pxr
+#define USDMEDIA_INTERNAL_NS pxrInternal_v@PROJECT_VERSION_MAJOR@_@PROJECT_VERSION_MINOR@_@PROJECT_VERSION_PATCH@__pxrReserved__
+#define PXR_NS_GLOBAL ::PXR_NS
+
+namespace USDMEDIA_INTERNAL_NS { }
+
+namespace PXR_NS {
+    using namespace USDMEDIA_INTERNAL_NS;
+}
+
+// Import direct dependencies into usdMedia's internal namespace.
+// This keeps resolution correct if package versions ever drift.
+namespace USDMEDIA_INTERNAL_NS {
+    using namespace TF_INTERNAL_NS;
+    using namespace VT_INTERNAL_NS;
+    using namespace SDF_INTERNAL_NS;
+    using namespace USD_INTERNAL_NS;
+    using namespace USDGEOM_INTERNAL_NS;
+#ifdef PXR_PYTHON_SUPPORT_ENABLED
+    using namespace BOOST_INTERNAL_NS;
+#endif
+}
+
+#define USDMEDIA_NAMESPACE_OPEN_SCOPE   namespace USDMEDIA_INTERNAL_NS {
+#define USDMEDIA_NAMESPACE_CLOSE_SCOPE  }
+#define USDMEDIA_NAMESPACE_USING_DIRECTIVE using namespace PXR_NS;
+
+#endif // PXR_USDMEDIA_H

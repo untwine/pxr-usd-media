@@ -1,5 +1,3 @@
-#!/pxrpythonsubst
-#
 # Copyright 2022 Pixar
 #
 # Licensed under the terms set forth in the LICENSE.txt file available at

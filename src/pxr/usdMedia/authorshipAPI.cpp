@@ -4,14 +4,14 @@
 // Licensed under the terms set forth in the LICENSE.txt file available at
 // https://openusd.org/license.
 //
-#include "pxr/usd/usdMedia/authorshipAPI.h"
-#include "pxr/usd/usd/schemaRegistry.h"
-#include "pxr/usd/usd/typed.h"
+#include <pxr/usdMedia/authorshipAPI.h>
+#include <pxr/usd/schemaRegistry.h>
+#include <pxr/usd/typed.h>
 
-#include "pxr/usd/sdf/types.h"
-#include "pxr/usd/sdf/assetPath.h"
+#include <pxr/sdf/types.h>
+#include <pxr/sdf/assetPath.h>
 
-PXR_NAMESPACE_OPEN_SCOPE
+USDMEDIA_NAMESPACE_OPEN_SCOPE
 
 // Register the schema with the TfType system.
 TF_REGISTRY_FUNCTION(TfType)
@@ -494,30 +494,30 @@ UsdMediaAuthorshipAPI::GetSchemaAttributeNames(
     return result;
 }
 
-PXR_NAMESPACE_CLOSE_SCOPE
+USDMEDIA_NAMESPACE_CLOSE_SCOPE
 
 // ===================================================================== //
 // Feel free to add custom code below this line. It will be preserved by
 // the code generator.
 //
 // Just remember to wrap code in the appropriate delimiters:
-// 'PXR_NAMESPACE_OPEN_SCOPE', 'PXR_NAMESPACE_CLOSE_SCOPE'.
+// 'USDMEDIA_NAMESPACE_OPEN_SCOPE', 'USDMEDIA_NAMESPACE_CLOSE_SCOPE'.
 // ===================================================================== //
 // --(BEGIN CUSTOM CODE)--
 
-#include "pxr/usd/usd/primRange.h"
-#include "pxr/usd/usd/schemaRegistry.h"
-#include "pxr/usd/usd/tokens.h"
-#include "pxr/usd/sdf/listOp.h"
-#include "pxr/usd/sdf/path.h"
-#include "pxr/usd/sdf/layer.h"
-#include "pxr/usd/sdf/primSpec.h"
+#include <pxr/usd/primRange.h>
+#include <pxr/usd/schemaRegistry.h>
+#include <pxr/usd/tokens.h>
+#include <pxr/sdf/listOp.h>
+#include <pxr/sdf/path.h>
+#include <pxr/sdf/layer.h>
+#include <pxr/sdf/primSpec.h>
 
 #include <algorithm>
 #include <map>
 #include <set>
 
-PXR_NAMESPACE_OPEN_SCOPE
+USDMEDIA_NAMESPACE_OPEN_SCOPE
 
 // The identifier as it appears in apiSchemas, ahead of ":instanceName".
 static const TfToken &
@@ -809,4 +809,4 @@ UsdMediaAuthorshipAPI::GetAllInLayer(const SdfLayerHandle &layer)
     return result;
 }
 
-PXR_NAMESPACE_CLOSE_SCOPE
+USDMEDIA_NAMESPACE_CLOSE_SCOPE

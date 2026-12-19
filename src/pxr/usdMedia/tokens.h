@@ -16,13 +16,13 @@
 // 
 // XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
-#include "pxr/pxr.h"
-#include "pxr/usd/usdMedia/api.h"
-#include "pxr/base/tf/staticData.h"
-#include "pxr/base/tf/token.h"
+#include <pxr/usdMedia/pxr.h>
+#include <pxr/usdMedia/api.h>
+#include <pxr/tf/staticData.h>
+#include <pxr/tf/token.h>
 #include <vector>
 
-PXR_NAMESPACE_OPEN_SCOPE
+USDMEDIA_NAMESPACE_OPEN_SCOPE
 
 
 /// \class UsdMediaTokensType
@@ -191,6 +191,6 @@ struct UsdMediaTokensType {
 /// for use in all public USD API.  \sa UsdMediaTokensType
 extern USDMEDIA_API TfStaticData<UsdMediaTokensType> UsdMediaTokens;
 
-PXR_NAMESPACE_CLOSE_SCOPE
+USDMEDIA_NAMESPACE_CLOSE_SCOPE
 
 #endif
